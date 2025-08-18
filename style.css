@@ -160,3 +160,22 @@ margin-bottom: 1rem;
     color: #fff;
     padding-right: 15px;
 }
+
+@media (min-width:320px) and (max-width:500px){
+    nav{
+        width: calc(100% - 40px);
+        border: 2px solid;
+        display: none;
+    }
+
+    .bannerTitle{
+        width: calc(100% - 40px);
+        padding-top: 6rem;
+    }
+
+    .subscribeWraper{
+        /* width: calc(100% - 40px); */
+        flex-direction: column;
+    }
+
+}
